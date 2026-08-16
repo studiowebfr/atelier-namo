@@ -1,0 +1,65 @@
+/**
+ * Bricolage Grotesque porte l'axe `wght` et un `opsz` optique. Public Sans
+ * n'a que l'axe `wght`. Voir docs/DESIGN.md §2 pour le rôle de chacune.
+ */
+
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  src: url('../assets/fonts/BricolageGrotesque-var.woff2') format('woff2');
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Public Sans';
+  src: url('../assets/fonts/PublicSans-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Public Sans';
+  src: url('../assets/fonts/PublicSans-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Public Sans';
+  src: url('../assets/fonts/PublicSans-SemiBold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--taille-corps);
+  font-weight: 400;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: var(--font-display);
+  font-optical-sizing: auto;
+  letter-spacing: -0.01em;
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+/* Le manifeste du Contact — « PRENEZ VOTRE TEMPS. » — la plus grande typo du site */
+.font-manifeste {
+  font-family: var(--font-display);
+  font-size: var(--taille-manifeste);
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: -0.015em;
+}

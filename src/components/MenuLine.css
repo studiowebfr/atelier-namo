@@ -1,0 +1,53 @@
+.menu-line {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--espace-md);
+  padding-block: var(--espace-xs);
+  border-bottom: 1px dashed color-mix(in srgb, var(--couleur-texte) 20%, transparent);
+}
+
+.menu-line__texte {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15em;
+}
+
+.menu-line__nom {
+  font-size: var(--taille-grande);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--espace-xs);
+  flex-wrap: wrap;
+}
+
+.menu-line__etiquette {
+  font-family: var(--font-body);
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0.2em 0.6em;
+  border-radius: var(--radius-pill);
+  background: var(--sauge-douce);
+  color: var(--vert-profond);
+}
+
+.menu-line__description {
+  font-size: 0.85rem;
+  color: color-mix(in srgb, var(--couleur-texte) 78%, transparent);
+}
+
+.menu-line__prix {
+  flex-shrink: 0;
+  font-size: var(--taille-grande);
+  color: var(--orange-brulee-fonce);
+}
+
+.menu-line--mise-en-avant {
+  border-bottom-style: solid;
+}
+
+.menu-line--mise-en-avant .menu-line__nom {
+  color: var(--orange-brulee-fonce);
+}

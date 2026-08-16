@@ -1,0 +1,45 @@
+.page-legale {
+  padding-block: var(--espace-2xl) var(--espace-xl);
+}
+
+.page-legale__contenu {
+  max-width: var(--mesure-texte);
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--espace-lg);
+}
+
+.page-legale h1 {
+  font-size: var(--taille-titre-2);
+}
+
+.page-legale h2 {
+  font-size: var(--taille-titre-3);
+  color: var(--orange-brulee-fonce);
+  margin-bottom: var(--espace-xs);
+}
+
+.page-legale section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espace-2xs);
+}
+
+.page-legale dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: var(--espace-2xs) var(--espace-md);
+}
+
+.page-legale dt {
+  font-weight: 600;
+  /* 78% et non 70% : vérifié au contrastomètre, voir docs/DESIGN.md — en dessous
+     de 72% environ, ce mélange passe sous 4,5:1 sur fond creme. */
+  color: color-mix(in srgb, var(--couleur-texte) 78%, transparent);
+}
+
+.page-legale .a-completer {
+  color: var(--orange-brulee-fonce);
+  font-style: italic;
+}

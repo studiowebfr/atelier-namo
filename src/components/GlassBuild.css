@@ -1,0 +1,20 @@
+.glass-build {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.glass-build--reduit {
+  max-width: 160px;
+  margin-inline: auto;
+}
+
+.glass-build--plein {
+  max-width: 320px;
+  margin-inline: auto;
+}
+
+.glass-build g,
+.glass-build ellipse {
+  transition: none;
+}

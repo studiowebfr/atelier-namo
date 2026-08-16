@@ -1,0 +1,129 @@
+.hero {
+  position: relative;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding-block: var(--espace-2xl);
+  overflow: clip;
+}
+
+.hero__fond {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+
+.hero__image {
+  height: 100%;
+  border-radius: 0;
+}
+
+/* Le repère de placeholder (nom de fichier/dimensions) est centré par défaut
+   (components/PlaceholderImage.css) — ici l'image sert de fond plein cadre
+   derrière le titre, donc on le renvoie tout en bas pour ne pas le recouvrir. */
+.hero__image .placeholder-image__contenu {
+  align-self: flex-end;
+  margin-bottom: var(--espace-lg);
+  opacity: 0.6;
+}
+
+.hero__voile {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    color-mix(in srgb, var(--creme) 40%, transparent) 0%,
+    color-mix(in srgb, var(--creme) 75%, transparent) 62%,
+    var(--creme) 100%
+  );
+}
+
+.hero__contenu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--espace-sm);
+}
+
+.hero__verre {
+  width: 130px;
+  margin-bottom: var(--espace-xs);
+}
+
+.hero__titre {
+  font-size: var(--taille-titre-1);
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+  color: var(--vert-profond);
+}
+
+.hero__formule {
+  font-size: var(--taille-manifeste);
+  color: var(--vert-profond);
+  line-height: 1.15;
+}
+
+.hero__sous-ligne {
+  max-width: 34ch;
+  font-size: var(--taille-grande);
+  color: color-mix(in srgb, var(--couleur-texte) 85%, transparent);
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--espace-sm);
+  margin-top: var(--espace-sm);
+}
+
+.hero__scroll {
+  position: absolute;
+  bottom: var(--espace-lg);
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  justify-content: center;
+}
+
+.hero__scroll-trait {
+  width: 1.5px;
+  height: 34px;
+  background: color-mix(in srgb, var(--vert-profond) 45%, transparent);
+  border-radius: var(--radius-pill);
+  animation: descend-doux 2.6s var(--ease-doux-lineaire) infinite;
+}
+
+@keyframes descend-doux {
+  0% {
+    transform: scaleY(0.3);
+    transform-origin: top;
+    opacity: 0.3;
+  }
+  50% {
+    transform: scaleY(1);
+    transform-origin: top;
+    opacity: 1;
+  }
+  100% {
+    transform: scaleY(0.3);
+    transform-origin: bottom;
+    opacity: 0.3;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero__scroll {
+    display: none;
+  }
+}
+
+@media (max-width: 719px) {
+  .hero__titre {
+    font-size: clamp(3rem, 2.4rem + 8vw, 4.5rem);
+  }
+}

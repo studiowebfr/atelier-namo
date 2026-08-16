@@ -1,0 +1,42 @@
+.nav-principale {
+  display: none;
+}
+
+@media (min-width: 960px) {
+  .nav-principale {
+    display: block;
+  }
+
+  .nav-principale ul {
+    display: flex;
+    align-items: center;
+    gap: var(--espace-lg);
+  }
+
+  .nav-principale a {
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding-block: var(--espace-2xs);
+    position: relative;
+  }
+
+  .nav-principale a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 100%;
+    bottom: -2px;
+    height: 2px;
+    border-radius: var(--radius-pill);
+    background: var(--orange-brulee-fonce);
+    transition: right 0.35s var(--ease-doux-lineaire);
+  }
+
+  .nav-principale a:hover::after,
+  .nav-principale a:focus-visible::after {
+    right: 0;
+  }
+}

@@ -1,0 +1,5 @@
+# Projet de démonstration, non destiné à être indexé — voir atelier.ts (maquette: true).
+# Le jour où ce site devient officiel : passez `maquette` à false dans src/data/atelier.ts
+# ET remplacez les deux lignes ci-dessous par "User-agent: *" / "Allow: /".
+User-agent: *
+Disallow: /

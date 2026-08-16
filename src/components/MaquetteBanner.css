@@ -1,0 +1,17 @@
+.bandeau-maquette {
+  position: relative;
+  z-index: var(--z-bandeau-maquette);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--espace-2xs) var(--espace-md);
+  background: var(--vert-profond);
+  color: var(--creme);
+  text-align: center;
+}
+
+.bandeau-maquette p {
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  letter-spacing: 0.01em;
+}

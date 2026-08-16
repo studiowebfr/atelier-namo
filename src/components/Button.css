@@ -1,0 +1,57 @@
+/**
+ * Le CTA est toujours un bouton plein orange-brulee-fonce + texte crème
+ * (4,70:1, voir docs/DESIGN.md §1.1) — l'orange clair ne porte jamais de
+ * texte, sur aucun fond.
+ */
+.bouton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--espace-2xs);
+  min-height: var(--cible-tactile-min);
+  padding: var(--espace-xs) var(--espace-lg);
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: 0.01em;
+  border-radius: var(--radius-pill);
+  border: 1.5px solid currentColor;
+  transition:
+    background-color 0.25s var(--ease-doux-lineaire),
+    color 0.25s var(--ease-doux-lineaire),
+    transform 0.25s var(--ease-doux);
+}
+
+.bouton:hover {
+  transform: translateY(-2px);
+}
+
+.bouton--primaire {
+  background: var(--orange-brulee-fonce);
+  color: var(--creme);
+  border-color: var(--orange-brulee-fonce);
+}
+
+.bouton--primaire:hover {
+  background: var(--perle-cacao);
+  border-color: var(--perle-cacao);
+}
+
+.bouton--fantome {
+  background: transparent;
+  color: currentColor;
+}
+
+.bouton--telephone {
+  background: var(--vert-profond);
+  color: var(--creme);
+  border-color: var(--vert-profond);
+  min-height: 52px;
+  padding-inline: var(--espace-lg);
+  font-size: 1rem;
+}
+
+.bouton--telephone:hover {
+  background: var(--perle-cacao);
+  border-color: var(--perle-cacao);
+}

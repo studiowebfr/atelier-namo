@@ -1,0 +1,49 @@
+.matcha {
+  padding-block: var(--espace-2xl);
+}
+
+.matcha__conteneur {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--espace-xl);
+  align-items: center;
+  max-width: 900px;
+  margin-inline: auto;
+  text-align: center;
+}
+
+.matcha__image {
+  max-width: 260px;
+  margin-inline: auto;
+}
+
+.matcha__kicker {
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--orange-brulee-fonce);
+  margin-bottom: var(--espace-sm);
+}
+
+.matcha__titre {
+  font-size: var(--taille-titre-1);
+  margin-bottom: var(--espace-md);
+}
+
+.matcha__texte p.mesure-texte-serree {
+  margin-inline: auto;
+  font-size: var(--taille-grande);
+}
+
+@media (min-width: 720px) {
+  .matcha__conteneur {
+    grid-template-columns: 0.8fr 1.2fr;
+    text-align: left;
+  }
+
+  .matcha__texte p.mesure-texte-serree {
+    margin-inline: 0;
+  }
+}

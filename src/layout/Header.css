@@ -1,0 +1,117 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-header);
+  padding-block: var(--espace-md);
+  background: color-mix(in srgb, var(--sauge) 78%, transparent);
+  backdrop-filter: blur(8px);
+  color: var(--vert-profond);
+  transition:
+    padding-block 0.3s var(--ease-doux-lineaire),
+    background-color 0.3s var(--ease-doux-lineaire),
+    box-shadow 0.3s var(--ease-doux-lineaire);
+}
+
+.header--compact {
+  padding-block: var(--espace-xs);
+  background: color-mix(in srgb, var(--sauge) 92%, transparent);
+  box-shadow: 0 1px 0 color-mix(in srgb, var(--vert-profond) 12%, transparent);
+}
+
+/* Contraste inversé quand le header survole une section à fond crème
+   (docs/DESIGN.md §1.1) : le texte reste vert-profond dans les deux cas,
+   seul le fond du bandeau change de teinte. */
+.header--sur-creme {
+  background: color-mix(in srgb, var(--creme) 82%, transparent);
+}
+
+.header--sur-creme.header--compact {
+  background: color-mix(in srgb, var(--creme) 95%, transparent);
+}
+
+.header__contenu {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--espace-md);
+  padding-inline: var(--marge-page);
+}
+
+.header__logo {
+  font-size: 1.3rem;
+  letter-spacing: 0.01em;
+}
+
+.header__actions {
+  display: flex;
+  align-items: center;
+  gap: var(--espace-md);
+}
+
+.header__telephone {
+  display: none;
+}
+
+@media (min-width: 960px) {
+  .header__telephone {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--espace-2xs);
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    font-weight: 600;
+  }
+}
+
+.header__bouton-menu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--cible-tactile-min);
+  height: var(--cible-tactile-min);
+}
+
+.header__icone-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  width: 22px;
+}
+
+.header__icone-menu span {
+  display: block;
+  height: 2px;
+  border-radius: var(--radius-pill);
+  background: currentColor;
+}
+
+@media (min-width: 960px) {
+  .header__bouton-menu {
+    display: none;
+  }
+}
+
+.barre-appel {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: var(--z-header);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--espace-xs);
+  min-height: 56px;
+  padding-block: env(safe-area-inset-bottom, 0px);
+  background: var(--orange-brulee-fonce);
+  color: var(--creme);
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+@media (min-width: 960px) {
+  .barre-appel {
+    display: none;
+  }
+}

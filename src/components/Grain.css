@@ -1,0 +1,27 @@
+.grain {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0.03;
+  mix-blend-mode: multiply;
+}
+
+.grain::before {
+  content: '';
+  position: absolute;
+  inset: -50%;
+  filter: url('#grain-filtre');
+}
+
+@media (max-width: 719px) {
+  .grain {
+    opacity: 0.015;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .grain {
+    opacity: 0.015;
+  }
+}

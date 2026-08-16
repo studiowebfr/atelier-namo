@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- URLs relatives tant que le domaine de production n'est pas connu (voir src/data/seo.ts, siteUrl).
+     À préfixer par le vrai domaine avant tout déploiement public. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>/</loc></url>
+  <url><loc>/carte</loc></url>
+  <url><loc>/mentions-legales</loc></url>
+  <url><loc>/confidentialite</loc></url>
+</urlset>

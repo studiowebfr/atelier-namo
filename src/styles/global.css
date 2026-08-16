@@ -1,0 +1,87 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--couleur-fond);
+  color: var(--couleur-texte);
+  overflow-x: hidden;
+}
+
+.mesure-texte {
+  max-width: var(--mesure-texte);
+}
+
+.mesure-texte-serree {
+  max-width: var(--mesure-texte-serree);
+}
+
+.conteneur {
+  width: 100%;
+  padding-inline: var(--marge-page);
+}
+
+.plein-cadre {
+  width: 100%;
+}
+
+/* Section à fond sauge : le texte doit toujours rester --vert-profond ou
+   --perle-cacao ici (docs/DESIGN.md §1.1) — jamais --creme, jamais l'accent. */
+.section-sauge {
+  background: var(--couleur-fond-sauge);
+  color: var(--vert-profond);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.lien-evitement {
+  position: fixed;
+  top: -100%;
+  left: var(--espace-sm);
+  z-index: 100;
+  padding: var(--espace-xs) var(--espace-sm);
+  background: var(--vert-profond);
+  color: var(--creme);
+  border-radius: var(--radius-s);
+  transition: top 0.2s var(--ease-doux-lineaire);
+}
+
+.lien-evitement:focus-visible {
+  top: var(--espace-sm);
+}
+
+/* Focus visible cohérent partout ; jamais remplacé par un simple changement de couleur */
+:focus-visible {
+  outline: 2px solid var(--couleur-accent);
+  outline-offset: 3px;
+  border-radius: var(--radius-s);
+}
+
+::selection {
+  background: var(--vert-profond);
+  color: var(--creme);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* En dessous de la ligne de flottaison, l'expérience gagne sur la performance
+   pure — mais on garde content-visibility pour ne pas payer le rendu tant
+   que la section n'est pas approchée (brief PERFORMANCE). */
+.section-differee {
+  content-visibility: auto;
+  contain-intrinsic-size: 0 800px;
+}

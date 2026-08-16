@@ -1,0 +1,58 @@
+.calme {
+  padding-block: var(--espace-2xl);
+  background: var(--creme);
+}
+
+.calme__grille {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--espace-xl);
+  align-items: center;
+}
+
+.calme__kicker {
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--orange-brulee-fonce);
+  margin-bottom: var(--espace-sm);
+}
+
+.calme__titre {
+  font-size: var(--taille-titre-2);
+  line-height: 1.15;
+  margin-bottom: var(--espace-md);
+  max-width: 26ch;
+}
+
+.calme__paragraphe {
+  font-size: var(--taille-grande);
+  margin-bottom: var(--espace-md);
+}
+
+.calme__details {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espace-2xs);
+  margin-bottom: var(--espace-md);
+  color: color-mix(in srgb, var(--couleur-texte) 85%, transparent);
+}
+
+.calme__proximite {
+  font-size: 0.9rem;
+  color: color-mix(in srgb, var(--couleur-texte) 70%, transparent);
+}
+
+.calme__image {
+  max-width: 420px;
+  margin-inline: auto;
+}
+
+@media (min-width: 860px) {
+  .calme__grille {
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: var(--espace-2xl);
+  }
+}

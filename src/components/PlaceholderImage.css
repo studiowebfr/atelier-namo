@@ -1,0 +1,53 @@
+.placeholder-image {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: repeating-linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--couleur-texte) 8%, transparent) 0,
+    color-mix(in srgb, var(--couleur-texte) 8%, transparent) 1px,
+    transparent 1px,
+    transparent 14px
+  );
+  background-color: color-mix(in srgb, var(--couleur-fond) 90%, var(--couleur-texte) 10%);
+  border: 1px solid color-mix(in srgb, var(--couleur-texte) 18%, transparent);
+  overflow: hidden;
+}
+
+.placeholder-image--rectangle {
+  border-radius: var(--radius-l);
+}
+
+.placeholder-image--cercle {
+  border-radius: 50%;
+}
+
+.placeholder-image--arche {
+  border-radius: 50% 50% var(--radius-s) var(--radius-s) / 35% 35% var(--radius-s) var(--radius-s);
+}
+
+.placeholder-image--blob {
+  border-radius: 62% 38% 55% 45% / 48% 42% 58% 52%;
+}
+
+.placeholder-image__contenu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--espace-2xs);
+  color: color-mix(in srgb, var(--couleur-texte) 55%, transparent);
+  font-family: var(--font-body);
+  text-align: center;
+  padding: var(--espace-sm);
+}
+
+.placeholder-image__nom {
+  font-size: 0.75rem;
+  letter-spacing: 0.02em;
+}
+
+.placeholder-image__dimensions {
+  font-size: 0.7rem;
+  opacity: 0.7;
+}

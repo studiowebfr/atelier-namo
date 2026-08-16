@@ -1,0 +1,43 @@
+.manger {
+  padding-block: var(--espace-2xl);
+  background: var(--creme);
+}
+
+.manger__contenu {
+  max-width: var(--mesure-texte);
+  margin-inline: auto;
+  text-align: center;
+}
+
+.manger__kicker {
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--orange-brulee-fonce);
+  margin-bottom: var(--espace-sm);
+}
+
+.manger__titre {
+  font-size: var(--taille-titre-1);
+  margin-bottom: var(--espace-md);
+}
+
+.manger__texte {
+  margin-inline: auto;
+  font-size: var(--taille-grande);
+  margin-bottom: var(--espace-md);
+}
+
+.manger__vegetarien {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--espace-2xs);
+  padding: var(--espace-2xs) var(--espace-md);
+  border-radius: var(--radius-pill);
+  background: var(--sauge-douce);
+  color: var(--vert-profond);
+  font-weight: 600;
+  font-size: 0.9rem;
+}

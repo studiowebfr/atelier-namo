@@ -1,0 +1,77 @@
+.contact {
+  padding-block: var(--espace-2xl) var(--espace-2xl);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--espace-lg);
+}
+
+.contact__verre {
+  width: 200px;
+}
+
+.contact__manifeste {
+  max-width: 18ch;
+  color: var(--vert-profond);
+}
+
+.contact__infos {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--espace-sm);
+}
+
+.contact__fermeture {
+  padding: var(--espace-xs) var(--espace-md);
+  border-radius: var(--radius-pill);
+  background: var(--orange-brulee-fonce);
+  color: var(--creme);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.contact__horaires {
+  font-size: var(--taille-grande);
+}
+
+.contact__horaires--a-completer {
+  /* vert-profond plein, jamais dilué : sur fond sauge, une version
+     transparente tombe sous 4,5:1 (audit axe-core) — voir docs/DESIGN.md §1.1. */
+  color: var(--vert-profond);
+  font-size: 0.95rem;
+}
+
+.contact__telephone {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--espace-xs);
+  min-height: 56px;
+  padding-inline: var(--espace-xl);
+  border-radius: var(--radius-pill);
+  background: var(--vert-profond);
+  color: var(--creme);
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+.contact__adresse {
+  font-size: 1rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.contact__facebook {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--espace-2xs);
+  font-weight: 600;
+}
+
+.contact__restaurant {
+  /* Discret par la taille, pas par le contraste : vert-profond dilué sur
+     fond sauge tombe à 2,82:1 (audit axe-core) — voir docs/DESIGN.md §1.1. */
+  font-size: 0.8rem;
+  color: var(--vert-profond);
+}

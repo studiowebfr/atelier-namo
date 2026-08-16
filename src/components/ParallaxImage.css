@@ -1,0 +1,7 @@
+.parallax-image {
+  overflow: hidden;
+}
+
+.parallax-image__inner {
+  will-change: auto;
+}

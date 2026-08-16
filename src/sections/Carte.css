@@ -1,0 +1,65 @@
+.carte-section {
+  padding-block: var(--espace-2xl);
+  background: var(--creme);
+}
+
+.carte-section__entete {
+  text-align: center;
+  max-width: var(--mesure-texte);
+  margin-inline: auto;
+  margin-bottom: var(--espace-xl);
+}
+
+.carte-section__kicker {
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--orange-brulee-fonce);
+  margin-bottom: var(--espace-sm);
+}
+
+.carte-section__titre {
+  font-size: var(--taille-titre-1);
+  margin-bottom: var(--espace-sm);
+}
+
+.carte-section__liste {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--espace-lg) var(--espace-2xl);
+  max-width: 780px;
+  margin-inline: auto;
+  margin-bottom: var(--espace-xl);
+}
+
+.carte-section__item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espace-3xs);
+  padding-bottom: var(--espace-md);
+  border-bottom: 1px dashed var(--vert-profond-doux);
+}
+
+.carte-section__nom {
+  font-size: var(--taille-grande);
+}
+
+.carte-section__description {
+  font-size: 0.9rem;
+  color: color-mix(in srgb, var(--couleur-texte) 78%, transparent);
+}
+
+.carte-section__lien {
+  display: block;
+  text-align: center;
+  font-weight: 600;
+  color: var(--orange-brulee-fonce);
+}
+
+@media (min-width: 720px) {
+  .carte-section__liste {
+    grid-template-columns: 1fr 1fr;
+  }
+}

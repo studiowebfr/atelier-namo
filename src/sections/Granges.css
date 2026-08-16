@@ -1,0 +1,49 @@
+.granges {
+  padding-block: var(--espace-2xl);
+  background: var(--creme);
+}
+
+.granges__grille {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--espace-xl);
+  align-items: center;
+}
+
+.granges__kicker {
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--orange-brulee-fonce);
+  margin-bottom: var(--espace-sm);
+}
+
+.granges__titre {
+  font-size: var(--taille-titre-1);
+  margin-bottom: var(--espace-md);
+}
+
+.granges__cta {
+  margin-top: var(--espace-lg);
+}
+
+.granges__carte {
+  max-width: 420px;
+  margin-inline: auto;
+  width: 100%;
+}
+
+.granges__svg {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-l);
+}
+
+@media (min-width: 860px) {
+  .granges__grille {
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: var(--espace-2xl);
+  }
+}
